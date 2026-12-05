@@ -21,6 +21,16 @@ The released model retains a compact deployment interface. Physics gates,
 targets, and direction-cosine losses are used during training; inference requires
 only acceleration, angular rate, timestep, and recurrent state.
 
+## Research fork
+
+This is a research fork of [GinkgoQ/TG-DCM-PINN](https://github.com/GinkgoQ/TG-DCM-PINN), based on upstream commit [e27a43a](https://github.com/GinkgoQ/TG-DCM-PINN/commit/e27a43a1d3b6b4d3a82355414523e25bc97ca370). The released estimator, checkpoint and upstream attribution are preserved. The additional material investigates the limits of six-axis attitude estimation and the evidential quality of the reported benchmarks.
+
+- [Source corpus and review](sources/README.md): inspected papers and pinned repositories, with access and verification boundaries.
+- [Second-pass benchmark audit](sources/review/09_second_pass_verification.md): dataset duplication, grouping, preprocessing and statistical sensitivity.
+- [Closure-constrained tilt hypothesis](sources/proposals/README.md): mathematical derivation, counterexamples and a falsification protocol.
+
+The proposed observer is not implemented as a released estimator. Synthetic closure checks are not a real-data performance result. For the original release, cite upstream using the citation below. For the fork-specific analysis, identify the exact fork revision and relevant source file.
+
 ## Release contents
 
 | Item            | Released artifact                                       |
