@@ -274,7 +274,20 @@ twine check dist/*
 Contribution and reporting policies are defined in
 [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`SECURITY.md`](SECURITY.md).
 
+## License and attribution
+
+Apache-2.0. See [`LICENSE`](LICENSE). The estimator and
+data-pipeline lineage includes the Apache-2.0.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
 ## Citation
+
+### Upstream estimator and software release
 
 Repository metadata are provided in [`CITATION.cff`](CITATION.cff). Until a
 paper DOI is assigned, cite the software release:
@@ -289,7 +302,16 @@ paper DOI is assigned, cite the software release:
 }
 ```
 
-## License and attribution
+### Independent research fork
 
-Apache-2.0. See [`LICENSE`](LICENSE). The estimator and
-data-pipeline lineage includes the Apache-2.0.
+Cite the fork separately when using its benchmark audit or closure-constrained tilt analysis. This citation does not replace the original software citation above. A BibTeX file for these fork-specific contributions is provided in [CITATION.fork.bib](CITATION.fork.bib).
+
+```bibtex
+@misc{asgharpoor2026tgdcmaudit,
+  author = {Asgharpoor Golroudbari, Arman},
+  title = {{TG-DCM-PINN-c1: Independent Benchmark Audit and Closure-Constrained Tilt Analysis}},
+  year = {2026},
+  url = {https://github.com/Armanasq/TG-DCM-PINN-c1},
+  note = {Research fork; independent analysis only; specify the revision used}
+}
+```
